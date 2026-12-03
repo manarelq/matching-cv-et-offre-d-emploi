@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Agentic Recruitment – matching CV ↔ offre d'emploi
 
 Plateforme de recrutement pilotée par l'**Agentic AI** : le recruteur publie des offres, les candidats déposent
@@ -131,3 +132,6 @@ Pour régénérer les documents fictifs : `python data/generate_samples.py`.
 - OCR : activer `OCR_ENABLED=true` et installer Tesseract + `pytesseract` + `Pillow` pour les documents scannés.
 - Les migrations de base ne sont pas gérées (tables créées au démarrage) ; ajouter Alembic pour une mise en production.
 - Fichiers stockés sur disque (volume Docker) ; prévoir une politique de conservation.
+=======
+# matching-cv-et-offre-d-emploi
+>>>>>>> 3dd02a4df30284b400453339a01106228e272ccb
