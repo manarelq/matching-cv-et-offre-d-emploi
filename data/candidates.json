@@ -1,0 +1,47 @@
+[
+  {
+    "key": "salma_alaoui",
+    "offer_index": 0,
+    "email": "salma.alaoui@example.test",
+    "first": "Salma",
+    "last": "Alaoui",
+    "phone": "0600000001",
+    "scenario": "Test 1 - profil fortement adéquat"
+  },
+  {
+    "key": "youssef_tazi",
+    "offer_index": 0,
+    "email": "youssef.tazi@example.test",
+    "first": "Youssef",
+    "last": "Tazi",
+    "phone": "0600000002",
+    "scenario": "Tests 2 et 3 - compétences manquantes et expérience insuffisante"
+  },
+  {
+    "key": "imane_bennani",
+    "offer_index": 1,
+    "email": "imane.bennani@example.test",
+    "first": "Imane",
+    "last": "Bennani",
+    "phone": "0600000003",
+    "scenario": "Test 1 - profil fortement adéquat (full stack)"
+  },
+  {
+    "key": "karim_idrissi",
+    "offer_index": 1,
+    "email": "karim.idrissi@example.test",
+    "first": "Karim",
+    "last": "El Idrissi",
+    "phone": "0600000004",
+    "scenario": "Test 4 - incohérences volontaires (niveau de diplôme + nom sur la CIN)"
+  },
+  {
+    "key": "nadia_chraibi",
+    "offer_index": 0,
+    "email": "nadia.chraibi@example.test",
+    "first": "Nadia",
+    "last": "Chraibi",
+    "phone": "0600000005",
+    "scenario": "Test 5 - document illisible (diplôme sans couche texte) -> erreur contrôlée"
+  }
+]
