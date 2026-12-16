@@ -1,0 +1,24 @@
+[
+  {
+    "title": "Data Analyst",
+    "description": "Rejoignez notre équipe data pour transformer les données métier en indicateurs de pilotage. Vous construirez des tableaux de bord, automatiserez les analyses et collaborerez avec les équipes produit.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 2,
+    "required_skills": ["Python", "SQL", "Power BI"],
+    "desired_skills": ["Machine Learning", "Tableau", "Git"],
+    "languages": ["Français", "Anglais"],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Développeur Full Stack",
+    "description": "Vous concevrez et développerez des applications web (API et interfaces) au sein d'une équipe agile, de la conception au déploiement.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 3,
+    "required_skills": ["JavaScript", "React", "Python", "SQL"],
+    "desired_skills": ["Docker", "Git", "TypeScript"],
+    "languages": ["Français", "Anglais"],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Rabat"
+  }
+]

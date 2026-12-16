@@ -1,0 +1,2655 @@
+[
+  {
+    "title": "Product Owner Data Junior",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de recueillir les besoins métier, prioriser le backlog et piloter la livraison de produits data avec les équipes techniques. Vous travaillerez avec Agile, Excel, SQL et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "Agile",
+      "Excel",
+      "SQL"
+    ],
+    "desired_skills": [
+      "Tableau",
+      "Power BI"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Curiosité technique et goût pour la veille technologique.",
+    "location": "Fès"
+  },
+  {
+    "title": "Ingénieur QA Automatisation Junior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de définir la stratégie de tests, automatiser les scénarios et intégrer la qualité dans la chaîne CI/CD. Vous travaillerez avec REST API, CI/CD, Git et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "REST API",
+      "CI/CD",
+      "Git",
+      "Python"
+    ],
+    "desired_skills": [
+      "SQL",
+      "JavaScript"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Data Engineer",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de construire et maintenir les pipelines de données (collecte, transformation, stockage) fiables et industrialisés. Vous travaillerez avec PostgreSQL, ETL, Python et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 4,
+    "required_skills": [
+      "PostgreSQL",
+      "ETL",
+      "Python",
+      "SQL"
+    ],
+    "desired_skills": [
+      "Kubernetes",
+      "Spark"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Data Engineer Junior",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de construire et maintenir les pipelines de données (collecte, transformation, stockage) fiables et industrialisés. Vous travaillerez avec Python, SQL, PostgreSQL et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "Python",
+      "SQL",
+      "PostgreSQL",
+      "Airflow"
+    ],
+    "desired_skills": [
+      "Kubernetes",
+      "AWS",
+      "Spark"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Product Owner Data Junior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de recueillir les besoins métier, prioriser le backlog et piloter la livraison de produits data avec les équipes techniques. Vous travaillerez avec Agile, SQL, Excel et collaborerez avec les équipes produit et métier. Poste basé à Agadir.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "Agile",
+      "SQL",
+      "Excel"
+    ],
+    "desired_skills": [
+      "Python",
+      "Statistiques",
+      "Tableau"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Agadir"
+  },
+  {
+    "title": "Développeur Front-End Angular Junior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de faire évoluer une application métier Angular et garantir la qualité du code et des tests. Vous travaillerez avec TypeScript, HTML, CSS et collaborerez avec les équipes produit et métier. Poste basé à Tétouan.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "Angular"
+    ],
+    "desired_skills": [
+      "REST API",
+      "CI/CD",
+      "Git"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Tétouan"
+  },
+  {
+    "title": "Ingénieur Big Data",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de traiter de gros volumes de données et optimiser les traitements distribués de la plateforme data. Vous travaillerez avec Python, Spark, Linux et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 4,
+    "required_skills": [
+      "Python",
+      "Spark",
+      "Linux",
+      "SQL"
+    ],
+    "desired_skills": [
+      "Airflow",
+      "ETL"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Tanger"
+  },
+  {
+    "title": "Développeur Node.js",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de développer des services Node.js temps réel et des API consommées par les applications web et mobiles. Vous travaillerez avec Node.js, MongoDB, REST API et collaborerez avec les équipes produit et métier. Poste basé à El Jadida.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 2,
+    "required_skills": [
+      "Node.js",
+      "MongoDB",
+      "REST API",
+      "JavaScript"
+    ],
+    "desired_skills": [
+      "TypeScript",
+      "Redis",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Curiosité technique et goût pour la veille technologique.",
+    "location": "El Jadida"
+  },
+  {
+    "title": "Analyste Business Intelligence",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de modéliser les données, concevoir des rapports décisionnels et accompagner les métiers dans leur utilisation. Vous travaillerez avec Power BI, SQL, ETL et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 2,
+    "required_skills": [
+      "Power BI",
+      "SQL",
+      "ETL",
+      "Excel"
+    ],
+    "desired_skills": [
+      "Azure",
+      "Python"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Data Scientist Junior",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de concevoir, entraîner et évaluer des modèles prédictifs pour répondre à des enjeux métier concrets. Vous travaillerez avec Python, Scikit-learn, SQL et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "Python",
+      "Scikit-learn",
+      "SQL"
+    ],
+    "desired_skills": [
+      "PyTorch",
+      "Git"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Tanger"
+  },
+  {
+    "title": "Développeur Full Stack Senior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de concevoir et développer des applications web (API et interfaces) au sein d'une équipe agile, de la conception au déploiement. Vous travaillerez avec Node.js, SQL, REST API et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 6,
+    "required_skills": [
+      "Node.js",
+      "SQL",
+      "REST API"
+    ],
+    "desired_skills": [
+      "CI/CD",
+      "MongoDB",
+      "TypeScript"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Fès"
+  },
+  {
+    "title": "Ingénieur DevOps Junior",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de automatiser le déploiement, superviser les environnements et fiabiliser la chaîne CI/CD des équipes de développement. Vous travaillerez avec CI/CD, Git, Kubernetes et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 1,
+    "required_skills": [
+      "CI/CD",
+      "Git",
+      "Kubernetes",
+      "Docker"
+    ],
+    "desired_skills": [
+      "AWS",
+      "Python"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Data Scientist",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de concevoir, entraîner et évaluer des modèles prédictifs pour répondre à des enjeux métier concrets. Vous travaillerez avec Python, Scikit-learn, Pandas et collaborerez avec les équipes produit et métier. Poste basé à El Jadida.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 2,
+    "required_skills": [
+      "Python",
+      "Scikit-learn",
+      "Pandas"
+    ],
+    "desired_skills": [
+      "PyTorch",
+      "Spark"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "El Jadida"
+  },
+  {
+    "title": "Analyste Business Intelligence Junior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de modéliser les données, concevoir des rapports décisionnels et accompagner les métiers dans leur utilisation. Vous travaillerez avec ETL, Excel, SQL et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 0,
+    "required_skills": [
+      "ETL",
+      "Excel",
+      "SQL"
+    ],
+    "desired_skills": [
+      "Tableau",
+      "Statistiques"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Développeur Full Stack Senior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de concevoir et développer des applications web (API et interfaces) au sein d'une équipe agile, de la conception au déploiement. Vous travaillerez avec SQL, JavaScript, React et collaborerez avec les équipes produit et métier. Poste basé à Tétouan.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 8,
+    "required_skills": [
+      "SQL",
+      "JavaScript",
+      "React"
+    ],
+    "desired_skills": [
+      "CI/CD",
+      "Git",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Tétouan"
+  },
+  {
+    "title": "Data Scientist",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de concevoir, entraîner et évaluer des modèles prédictifs pour répondre à des enjeux métier concrets. Vous travaillerez avec Python, SQL, Scikit-learn et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 2,
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Scikit-learn",
+      "Pandas"
+    ],
+    "desired_skills": [
+      "Deep Learning",
+      "Spark"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Tanger"
+  },
+  {
+    "title": "Ingénieur Machine Learning Senior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de industrialiser des modèles de machine learning et assurer leur déploiement et leur suivi en production. Vous travaillerez avec Git, Python, Machine Learning et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 7,
+    "required_skills": [
+      "Git",
+      "Python",
+      "Machine Learning"
+    ],
+    "desired_skills": [
+      "Kubernetes",
+      "PyTorch",
+      "AWS"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Tanger"
+  },
+  {
+    "title": "Product Owner Data Junior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de recueillir les besoins métier, prioriser le backlog et piloter la livraison de produits data avec les équipes techniques. Vous travaillerez avec Agile, SQL, Excel et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 1,
+    "required_skills": [
+      "Agile",
+      "SQL",
+      "Excel"
+    ],
+    "desired_skills": [
+      "Python",
+      "Statistiques"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Développeur Java / Spring Boot Junior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de concevoir des micro-services Java et participer à l'architecture des solutions de la plateforme. Vous travaillerez avec Java, SQL, Spring Boot et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "Java",
+      "SQL",
+      "Spring Boot",
+      "REST API"
+    ],
+    "desired_skills": [
+      "CI/CD",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Ingénieur QA Automatisation Junior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de définir la stratégie de tests, automatiser les scénarios et intégrer la qualité dans la chaîne CI/CD. Vous travaillerez avec CI/CD, REST API, Python et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "CI/CD",
+      "REST API",
+      "Python",
+      "Git"
+    ],
+    "desired_skills": [
+      "Agile",
+      "Docker",
+      "SQL"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Développeur .NET",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de développer des applications d'entreprise en C# et assurer leur évolution dans un contexte agile. Vous travaillerez avec C#, Git, REST API et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 4,
+    "required_skills": [
+      "C#",
+      "Git",
+      "REST API"
+    ],
+    "desired_skills": [
+      "CI/CD",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Développeur Back-End Python",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de développer des API robustes et maintenables et optimiser les performances des services existants. Vous travaillerez avec PostgreSQL, Python, REST API et collaborerez avec les équipes produit et métier. Poste basé à Salé.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 4,
+    "required_skills": [
+      "PostgreSQL",
+      "Python",
+      "REST API"
+    ],
+    "desired_skills": [
+      "Redis",
+      "Celery"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Salé"
+  },
+  {
+    "title": "Analyste Business Intelligence Senior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de modéliser les données, concevoir des rapports décisionnels et accompagner les métiers dans leur utilisation. Vous travaillerez avec ETL, Excel, SQL et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 5,
+    "required_skills": [
+      "ETL",
+      "Excel",
+      "SQL",
+      "Power BI"
+    ],
+    "desired_skills": [
+      "Tableau",
+      "Python"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Casablanca"
+  },
+  {
+    "title": "Développeur .NET",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de développer des applications d'entreprise en C# et assurer leur évolution dans un contexte agile. Vous travaillerez avec SQL, C#, REST API et collaborerez avec les équipes produit et métier. Poste basé à Oujda.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 3,
+    "required_skills": [
+      "SQL",
+      "C#",
+      "REST API"
+    ],
+    "desired_skills": [
+      "CI/CD",
+      "Agile",
+      "Azure"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Oujda"
+  },
+  {
+    "title": "Data Analyst Junior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de transformer les données métier en indicateurs de pilotage, construire des tableaux de bord et automatiser les analyses. Vous travaillerez avec Statistiques, Power BI, Python et collaborerez avec les équipes produit et métier. Poste basé à El Jadida.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "Statistiques",
+      "Power BI",
+      "Python"
+    ],
+    "desired_skills": [
+      "Pandas",
+      "Machine Learning"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "El Jadida"
+  },
+  {
+    "title": "Développeur Node.js Senior",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de développer des services Node.js temps réel et des API consommées par les applications web et mobiles. Vous travaillerez avec REST API, Node.js, MongoDB et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 7,
+    "required_skills": [
+      "REST API",
+      "Node.js",
+      "MongoDB"
+    ],
+    "desired_skills": [
+      "Git",
+      "TypeScript",
+      "Redis"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Développeur PHP",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de maintenir et faire évoluer des applications web PHP et migrer progressivement les modules historiques. Vous travaillerez avec MySQL, CSS, HTML et collaborerez avec les équipes produit et métier. Poste basé à Agadir.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 3,
+    "required_skills": [
+      "MySQL",
+      "CSS",
+      "HTML"
+    ],
+    "desired_skills": [
+      "REST API",
+      "Linux",
+      "Vue.js"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Agadir"
+  },
+  {
+    "title": "Développeur Full Stack",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de concevoir et développer des applications web (API et interfaces) au sein d'une équipe agile, de la conception au déploiement. Vous travaillerez avec SQL, REST API, React et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 4,
+    "required_skills": [
+      "SQL",
+      "REST API",
+      "React",
+      "JavaScript"
+    ],
+    "desired_skills": [
+      "Docker",
+      "TypeScript",
+      "MongoDB"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Tanger"
+  },
+  {
+    "title": "Développeur Front-End",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de développer des interfaces web performantes, accessibles et responsives en lien étroit avec l'équipe design. Vous travaillerez avec React, JavaScript, HTML et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 2,
+    "required_skills": [
+      "React",
+      "JavaScript",
+      "HTML"
+    ],
+    "desired_skills": [
+      "Agile",
+      "Vue.js"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Développeur Node.js",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de développer des services Node.js temps réel et des API consommées par les applications web et mobiles. Vous travaillerez avec Node.js, JavaScript, REST API et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 4,
+    "required_skills": [
+      "Node.js",
+      "JavaScript",
+      "REST API"
+    ],
+    "desired_skills": [
+      "Git",
+      "TypeScript"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Développeur .NET",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de développer des applications d'entreprise en C# et assurer leur évolution dans un contexte agile. Vous travaillerez avec Git, REST API, SQL et collaborerez avec les équipes produit et métier. Poste basé à El Jadida.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 3,
+    "required_skills": [
+      "Git",
+      "REST API",
+      "SQL",
+      "C#"
+    ],
+    "desired_skills": [
+      "Docker",
+      "Agile"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "El Jadida"
+  },
+  {
+    "title": "Product Owner Data Junior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de recueillir les besoins métier, prioriser le backlog et piloter la livraison de produits data avec les équipes techniques. Vous travaillerez avec Agile, SQL, Excel et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "Agile",
+      "SQL",
+      "Excel"
+    ],
+    "desired_skills": [
+      "Power BI",
+      "Tableau",
+      "Statistiques"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Développeur Full Stack Junior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de concevoir et développer des applications web (API et interfaces) au sein d'une équipe agile, de la conception au déploiement. Vous travaillerez avec SQL, JavaScript, REST API et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "SQL",
+      "JavaScript",
+      "REST API",
+      "React"
+    ],
+    "desired_skills": [
+      "MongoDB",
+      "TypeScript",
+      "Git"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Développeur Node.js Senior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de développer des services Node.js temps réel et des API consommées par les applications web et mobiles. Vous travaillerez avec JavaScript, REST API, Node.js et collaborerez avec les équipes produit et métier. Poste basé à Salé.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 7,
+    "required_skills": [
+      "JavaScript",
+      "REST API",
+      "Node.js",
+      "MongoDB"
+    ],
+    "desired_skills": [
+      "Git",
+      "TypeScript",
+      "Redis"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Salé"
+  },
+  {
+    "title": "Ingénieur QA Automatisation",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de définir la stratégie de tests, automatiser les scénarios et intégrer la qualité dans la chaîne CI/CD. Vous travaillerez avec Python, Git, REST API et collaborerez avec les équipes produit et métier. Poste basé à Tétouan.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 2,
+    "required_skills": [
+      "Python",
+      "Git",
+      "REST API"
+    ],
+    "desired_skills": [
+      "SQL",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Tétouan"
+  },
+  {
+    "title": "Développeur .NET",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de développer des applications d'entreprise en C# et assurer leur évolution dans un contexte agile. Vous travaillerez avec REST API, SQL, Git et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 3,
+    "required_skills": [
+      "REST API",
+      "SQL",
+      "Git",
+      "C#"
+    ],
+    "desired_skills": [
+      "Azure",
+      "CI/CD",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Fès"
+  },
+  {
+    "title": "Data Analyst Senior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de transformer les données métier en indicateurs de pilotage, construire des tableaux de bord et automatiser les analyses. Vous travaillerez avec Statistiques, SQL, Python et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 5,
+    "required_skills": [
+      "Statistiques",
+      "SQL",
+      "Python"
+    ],
+    "desired_skills": [
+      "Pandas",
+      "Git"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Développeur Front-End Angular",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de faire évoluer une application métier Angular et garantir la qualité du code et des tests. Vous travaillerez avec TypeScript, CSS, Angular et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 4,
+    "required_skills": [
+      "TypeScript",
+      "CSS",
+      "Angular"
+    ],
+    "desired_skills": [
+      "Agile",
+      "CI/CD"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Ingénieur Big Data",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de traiter de gros volumes de données et optimiser les traitements distribués de la plateforme data. Vous travaillerez avec SQL, Linux, Spark et collaborerez avec les équipes produit et métier. Poste basé à Agadir.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 3,
+    "required_skills": [
+      "SQL",
+      "Linux",
+      "Spark"
+    ],
+    "desired_skills": [
+      "AWS",
+      "ETL"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Agadir"
+  },
+  {
+    "title": "Développeur Back-End Django Junior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de développer et maintenir une plateforme web Django et ses intégrations avec les systèmes partenaires. Vous travaillerez avec Python, Django, PostgreSQL et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "REST API"
+    ],
+    "desired_skills": [
+      "Git",
+      "Celery"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Développeur PHP Senior",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de maintenir et faire évoluer des applications web PHP et migrer progressivement les modules historiques. Vous travaillerez avec MySQL, PHP, JavaScript et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 8,
+    "required_skills": [
+      "MySQL",
+      "PHP",
+      "JavaScript",
+      "HTML"
+    ],
+    "desired_skills": [
+      "Vue.js",
+      "Linux"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": null,
+    "location": "Tanger"
+  },
+  {
+    "title": "Développeur Back-End Django Junior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de développer et maintenir une plateforme web Django et ses intégrations avec les systèmes partenaires. Vous travaillerez avec PostgreSQL, Django, REST API et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "PostgreSQL",
+      "Django",
+      "REST API",
+      "Python"
+    ],
+    "desired_skills": [
+      "Celery",
+      "Git"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Ingénieur DevOps",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de automatiser le déploiement, superviser les environnements et fiabiliser la chaîne CI/CD des équipes de développement. Vous travaillerez avec Docker, Linux, Kubernetes et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 3,
+    "required_skills": [
+      "Docker",
+      "Linux",
+      "Kubernetes"
+    ],
+    "desired_skills": [
+      "Azure",
+      "Airflow",
+      "Python"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Tanger"
+  },
+  {
+    "title": "Administrateur de Bases de Données",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de garantir la disponibilité, la performance et la sécurité des bases de données de production. Vous travaillerez avec MySQL, PostgreSQL, SQL et collaborerez avec les équipes produit et métier. Poste basé à Agadir.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 4,
+    "required_skills": [
+      "MySQL",
+      "PostgreSQL",
+      "SQL",
+      "Linux"
+    ],
+    "desired_skills": [
+      "Redis",
+      "MongoDB"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Agadir"
+  },
+  {
+    "title": "Ingénieur DevOps Junior",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de automatiser le déploiement, superviser les environnements et fiabiliser la chaîne CI/CD des équipes de développement. Vous travaillerez avec Docker, CI/CD, Git et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "Docker",
+      "CI/CD",
+      "Git",
+      "Kubernetes"
+    ],
+    "desired_skills": [
+      "Azure",
+      "Airflow",
+      "AWS"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Curiosité technique et goût pour la veille technologique.",
+    "location": "Tanger"
+  },
+  {
+    "title": "Développeur Back-End Python",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de développer des API robustes et maintenables et optimiser les performances des services existants. Vous travaillerez avec Python, REST API, FastAPI et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 2,
+    "required_skills": [
+      "Python",
+      "REST API",
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "desired_skills": [
+      "Celery",
+      "Redis",
+      "Django"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Casablanca"
+  },
+  {
+    "title": "Data Engineer",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de construire et maintenir les pipelines de données (collecte, transformation, stockage) fiables et industrialisés. Vous travaillerez avec SQL, PostgreSQL, ETL et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 4,
+    "required_skills": [
+      "SQL",
+      "PostgreSQL",
+      "ETL"
+    ],
+    "desired_skills": [
+      "Spark",
+      "Docker",
+      "Git"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Développeur .NET Senior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de développer des applications d'entreprise en C# et assurer leur évolution dans un contexte agile. Vous travaillerez avec REST API, Git, C# et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 5,
+    "required_skills": [
+      "REST API",
+      "Git",
+      "C#",
+      "SQL"
+    ],
+    "desired_skills": [
+      "Agile",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Curiosité technique et goût pour la veille technologique.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Data Engineer Junior",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de construire et maintenir les pipelines de données (collecte, transformation, stockage) fiables et industrialisés. Vous travaillerez avec ETL, Python, Airflow et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "ETL",
+      "Python",
+      "Airflow",
+      "SQL"
+    ],
+    "desired_skills": [
+      "Kubernetes",
+      "Spark",
+      "AWS"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Développeur .NET",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de développer des applications d'entreprise en C# et assurer leur évolution dans un contexte agile. Vous travaillerez avec Git, SQL, C# et collaborerez avec les équipes produit et métier. Poste basé à Agadir.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 2,
+    "required_skills": [
+      "Git",
+      "SQL",
+      "C#",
+      "REST API"
+    ],
+    "desired_skills": [
+      "CI/CD",
+      "Docker",
+      "Agile"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Curiosité technique et goût pour la veille technologique.",
+    "location": "Agadir"
+  },
+  {
+    "title": "Data Analyst Senior",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de transformer les données métier en indicateurs de pilotage, construire des tableaux de bord et automatiser les analyses. Vous travaillerez avec Statistiques, Python, Excel et collaborerez avec les équipes produit et métier. Poste basé à Agadir.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 8,
+    "required_skills": [
+      "Statistiques",
+      "Python",
+      "Excel",
+      "SQL"
+    ],
+    "desired_skills": [
+      "Git",
+      "Tableau",
+      "Machine Learning"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Agadir"
+  },
+  {
+    "title": "Développeur Back-End Django",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de développer et maintenir une plateforme web Django et ses intégrations avec les systèmes partenaires. Vous travaillerez avec PostgreSQL, Django, REST API et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 3,
+    "required_skills": [
+      "PostgreSQL",
+      "Django",
+      "REST API"
+    ],
+    "desired_skills": [
+      "Git",
+      "Docker",
+      "Celery"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Ingénieur Machine Learning Senior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de industrialiser des modèles de machine learning et assurer leur déploiement et leur suivi en production. Vous travaillerez avec Git, Scikit-learn, Machine Learning et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 8,
+    "required_skills": [
+      "Git",
+      "Scikit-learn",
+      "Machine Learning"
+    ],
+    "desired_skills": [
+      "PyTorch",
+      "Kubernetes"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Administrateur de Bases de Données Junior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de garantir la disponibilité, la performance et la sécurité des bases de données de production. Vous travaillerez avec SQL, Linux, MySQL et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "SQL",
+      "Linux",
+      "MySQL",
+      "PostgreSQL"
+    ],
+    "desired_skills": [
+      "MongoDB",
+      "Redis",
+      "Python"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Product Owner Data Senior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de recueillir les besoins métier, prioriser le backlog et piloter la livraison de produits data avec les équipes techniques. Vous travaillerez avec Excel, SQL, Agile et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 6,
+    "required_skills": [
+      "Excel",
+      "SQL",
+      "Agile"
+    ],
+    "desired_skills": [
+      "Tableau",
+      "Power BI",
+      "Python"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Curiosité technique et goût pour la veille technologique.",
+    "location": "Tanger"
+  },
+  {
+    "title": "Ingénieur IA Générative Senior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de développer des applications basées sur des LLM (assistants, agents, recherche documentaire) avec une approche orientée produit. Vous travaillerez avec REST API, FastAPI, LangChain et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 8,
+    "required_skills": [
+      "REST API",
+      "FastAPI",
+      "LangChain",
+      "Python"
+    ],
+    "desired_skills": [
+      "Redis",
+      "Git",
+      "LangGraph"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Administrateur de Bases de Données",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de garantir la disponibilité, la performance et la sécurité des bases de données de production. Vous travaillerez avec PostgreSQL, MySQL, SQL et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 3,
+    "required_skills": [
+      "PostgreSQL",
+      "MySQL",
+      "SQL",
+      "Linux"
+    ],
+    "desired_skills": [
+      "ETL",
+      "MongoDB"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Ingénieur DevOps",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de automatiser le déploiement, superviser les environnements et fiabiliser la chaîne CI/CD des équipes de développement. Vous travaillerez avec Docker, Linux, Git et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 4,
+    "required_skills": [
+      "Docker",
+      "Linux",
+      "Git",
+      "CI/CD"
+    ],
+    "desired_skills": [
+      "Airflow",
+      "Python",
+      "AWS"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Ingénieur IA Générative Junior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de développer des applications basées sur des LLM (assistants, agents, recherche documentaire) avec une approche orientée produit. Vous travaillerez avec LangChain, Python, REST API et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 0,
+    "required_skills": [
+      "LangChain",
+      "Python",
+      "REST API"
+    ],
+    "desired_skills": [
+      "PostgreSQL",
+      "Docker",
+      "Git"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Développeur Front-End Angular",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de faire évoluer une application métier Angular et garantir la qualité du code et des tests. Vous travaillerez avec HTML, CSS, Angular et collaborerez avec les équipes produit et métier. Poste basé à Tétouan.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 4,
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "Angular",
+      "TypeScript"
+    ],
+    "desired_skills": [
+      "Agile",
+      "CI/CD",
+      "REST API"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": null,
+    "location": "Tétouan"
+  },
+  {
+    "title": "Développeur Back-End Python Junior",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de développer des API robustes et maintenables et optimiser les performances des services existants. Vous travaillerez avec Python, REST API, FastAPI et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "Python",
+      "REST API",
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "desired_skills": [
+      "Redis",
+      "Django",
+      "Git"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Marrakech"
+  },
+  {
+    "title": "Data Scientist Senior",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de concevoir, entraîner et évaluer des modèles prédictifs pour répondre à des enjeux métier concrets. Vous travaillerez avec Machine Learning, Statistiques, Pandas et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 6,
+    "required_skills": [
+      "Machine Learning",
+      "Statistiques",
+      "Pandas",
+      "Python"
+    ],
+    "desired_skills": [
+      "Spark",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Fès"
+  },
+  {
+    "title": "Développeur .NET Junior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de développer des applications d'entreprise en C# et assurer leur évolution dans un contexte agile. Vous travaillerez avec C#, SQL, REST API et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "C#",
+      "SQL",
+      "REST API"
+    ],
+    "desired_skills": [
+      "Agile",
+      "Azure",
+      "CI/CD"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Rabat"
+  },
+  {
+    "title": "Analyste Business Intelligence Junior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de modéliser les données, concevoir des rapports décisionnels et accompagner les métiers dans leur utilisation. Vous travaillerez avec Excel, ETL, Power BI et collaborerez avec les équipes produit et métier. Poste basé à Oujda.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 1,
+    "required_skills": [
+      "Excel",
+      "ETL",
+      "Power BI",
+      "SQL"
+    ],
+    "desired_skills": [
+      "Tableau",
+      "Statistiques",
+      "Azure"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Oujda"
+  },
+  {
+    "title": "Développeur Node.js Junior",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de développer des services Node.js temps réel et des API consommées par les applications web et mobiles. Vous travaillerez avec MongoDB, REST API, JavaScript et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "MongoDB",
+      "REST API",
+      "JavaScript",
+      "Node.js"
+    ],
+    "desired_skills": [
+      "TypeScript",
+      "Docker",
+      "Git"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Tanger"
+  },
+  {
+    "title": "Administrateur de Bases de Données Junior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de garantir la disponibilité, la performance et la sécurité des bases de données de production. Vous travaillerez avec PostgreSQL, Linux, SQL et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 0,
+    "required_skills": [
+      "PostgreSQL",
+      "Linux",
+      "SQL",
+      "MySQL"
+    ],
+    "desired_skills": [
+      "Redis",
+      "MongoDB",
+      "Python"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Marrakech"
+  },
+  {
+    "title": "Développeur Java / Spring Boot Junior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de concevoir des micro-services Java et participer à l'architecture des solutions de la plateforme. Vous travaillerez avec Java, Spring Boot, SQL et collaborerez avec les équipes produit et métier. Poste basé à Agadir.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "REST API"
+    ],
+    "desired_skills": [
+      "MySQL",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Agadir"
+  },
+  {
+    "title": "Ingénieur IA Générative Senior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de développer des applications basées sur des LLM (assistants, agents, recherche documentaire) avec une approche orientée produit. Vous travaillerez avec Python, REST API, FastAPI et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 6,
+    "required_skills": [
+      "Python",
+      "REST API",
+      "FastAPI"
+    ],
+    "desired_skills": [
+      "LangGraph",
+      "Redis"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Tanger"
+  },
+  {
+    "title": "Développeur Front-End Angular Junior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de faire évoluer une application métier Angular et garantir la qualité du code et des tests. Vous travaillerez avec Angular, TypeScript, HTML et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 0,
+    "required_skills": [
+      "Angular",
+      "TypeScript",
+      "HTML"
+    ],
+    "desired_skills": [
+      "Git",
+      "REST API",
+      "CI/CD"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Fès"
+  },
+  {
+    "title": "Data Analyst Junior",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de transformer les données métier en indicateurs de pilotage, construire des tableaux de bord et automatiser les analyses. Vous travaillerez avec Excel, Python, SQL et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "Excel",
+      "Python",
+      "SQL",
+      "Power BI"
+    ],
+    "desired_skills": [
+      "Tableau",
+      "Machine Learning"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Curiosité technique et goût pour la veille technologique.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Product Owner Data",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de recueillir les besoins métier, prioriser le backlog et piloter la livraison de produits data avec les équipes techniques. Vous travaillerez avec Excel, SQL, Agile et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 4,
+    "required_skills": [
+      "Excel",
+      "SQL",
+      "Agile"
+    ],
+    "desired_skills": [
+      "Power BI",
+      "Statistiques",
+      "Tableau"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Fès"
+  },
+  {
+    "title": "Développeur Front-End",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de développer des interfaces web performantes, accessibles et responsives en lien étroit avec l'équipe design. Vous travaillerez avec CSS, HTML, JavaScript et collaborerez avec les équipes produit et métier. Poste basé à Oujda.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 3,
+    "required_skills": [
+      "CSS",
+      "HTML",
+      "JavaScript",
+      "React"
+    ],
+    "desired_skills": [
+      "Vue.js",
+      "Agile",
+      "Git"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Oujda"
+  },
+  {
+    "title": "Data Engineer Junior",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de construire et maintenir les pipelines de données (collecte, transformation, stockage) fiables et industrialisés. Vous travaillerez avec SQL, Python, ETL et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 1,
+    "required_skills": [
+      "SQL",
+      "Python",
+      "ETL",
+      "PostgreSQL"
+    ],
+    "desired_skills": [
+      "Kubernetes",
+      "AWS"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Développeur Java / Spring Boot Junior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de concevoir des micro-services Java et participer à l'architecture des solutions de la plateforme. Vous travaillerez avec REST API, Java, SQL et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "REST API",
+      "Java",
+      "SQL"
+    ],
+    "desired_skills": [
+      "Git",
+      "CI/CD",
+      "Docker"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": null,
+    "location": "Tanger"
+  },
+  {
+    "title": "Administrateur de Bases de Données Senior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de garantir la disponibilité, la performance et la sécurité des bases de données de production. Vous travaillerez avec MySQL, SQL, Linux et collaborerez avec les équipes produit et métier. Poste basé à Oujda.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 5,
+    "required_skills": [
+      "MySQL",
+      "SQL",
+      "Linux"
+    ],
+    "desired_skills": [
+      "Redis",
+      "Python",
+      "ETL"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Oujda"
+  },
+  {
+    "title": "Développeur Node.js Junior",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de développer des services Node.js temps réel et des API consommées par les applications web et mobiles. Vous travaillerez avec Node.js, MongoDB, REST API et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 0,
+    "required_skills": [
+      "Node.js",
+      "MongoDB",
+      "REST API"
+    ],
+    "desired_skills": [
+      "Git",
+      "Redis",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Fès"
+  },
+  {
+    "title": "Ingénieur Big Data",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de traiter de gros volumes de données et optimiser les traitements distribués de la plateforme data. Vous travaillerez avec Python, SQL, Spark et collaborerez avec les équipes produit et métier. Poste basé à Kénitra.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 4,
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "desired_skills": [
+      "AWS",
+      "Kubernetes"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Kénitra"
+  },
+  {
+    "title": "Développeur PHP Junior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de maintenir et faire évoluer des applications web PHP et migrer progressivement les modules historiques. Vous travaillerez avec HTML, CSS, PHP et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 0,
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "PHP"
+    ],
+    "desired_skills": [
+      "Vue.js",
+      "Linux",
+      "REST API"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Fès"
+  },
+  {
+    "title": "Data Analyst Junior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de transformer les données métier en indicateurs de pilotage, construire des tableaux de bord et automatiser les analyses. Vous travaillerez avec Power BI, Statistiques, SQL et collaborerez avec les équipes produit et métier. Poste basé à Salé.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "Power BI",
+      "Statistiques",
+      "SQL"
+    ],
+    "desired_skills": [
+      "Tableau",
+      "Machine Learning"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Curiosité technique et goût pour la veille technologique.",
+    "location": "Salé"
+  },
+  {
+    "title": "Product Owner Data",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de recueillir les besoins métier, prioriser le backlog et piloter la livraison de produits data avec les équipes techniques. Vous travaillerez avec SQL, Agile, Excel et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 2,
+    "required_skills": [
+      "SQL",
+      "Agile",
+      "Excel"
+    ],
+    "desired_skills": [
+      "Power BI",
+      "Python",
+      "Tableau"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Développeur Node.js Senior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de développer des services Node.js temps réel et des API consommées par les applications web et mobiles. Vous travaillerez avec MongoDB, Node.js, REST API et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 7,
+    "required_skills": [
+      "MongoDB",
+      "Node.js",
+      "REST API"
+    ],
+    "desired_skills": [
+      "Redis",
+      "Git"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Fès"
+  },
+  {
+    "title": "Développeur Front-End Angular Junior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de faire évoluer une application métier Angular et garantir la qualité du code et des tests. Vous travaillerez avec TypeScript, HTML, CSS et collaborerez avec les équipes produit et métier. Poste basé à Agadir.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 1,
+    "required_skills": [
+      "TypeScript",
+      "HTML",
+      "CSS"
+    ],
+    "desired_skills": [
+      "CI/CD",
+      "Agile",
+      "REST API"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Agadir"
+  },
+  {
+    "title": "Développeur .NET",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de développer des applications d'entreprise en C# et assurer leur évolution dans un contexte agile. Vous travaillerez avec REST API, Git, C# et collaborerez avec les équipes produit et métier. Poste basé à Meknès.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 2,
+    "required_skills": [
+      "REST API",
+      "Git",
+      "C#"
+    ],
+    "desired_skills": [
+      "Docker",
+      "Agile",
+      "Azure"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Meknès"
+  },
+  {
+    "title": "Data Engineer",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de construire et maintenir les pipelines de données (collecte, transformation, stockage) fiables et industrialisés. Vous travaillerez avec PostgreSQL, Python, SQL et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 2,
+    "required_skills": [
+      "PostgreSQL",
+      "Python",
+      "SQL",
+      "Airflow"
+    ],
+    "desired_skills": [
+      "Git",
+      "Kubernetes",
+      "AWS"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Tanger"
+  },
+  {
+    "title": "Développeur Back-End Django Senior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de développer et maintenir une plateforme web Django et ses intégrations avec les systèmes partenaires. Vous travaillerez avec Python, REST API, Django et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 7,
+    "required_skills": [
+      "Python",
+      "REST API",
+      "Django"
+    ],
+    "desired_skills": [
+      "Redis",
+      "Git",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Ingénieur QA Automatisation Junior",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de définir la stratégie de tests, automatiser les scénarios et intégrer la qualité dans la chaîne CI/CD. Vous travaillerez avec Python, REST API, CI/CD et collaborerez avec les équipes produit et métier. Poste basé à Agadir.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "Python",
+      "REST API",
+      "CI/CD",
+      "Git"
+    ],
+    "desired_skills": [
+      "Agile",
+      "SQL",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Agadir"
+  },
+  {
+    "title": "Développeur Back-End Python Senior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de développer des API robustes et maintenables et optimiser les performances des services existants. Vous travaillerez avec FastAPI, PostgreSQL, Python et collaborerez avec les équipes produit et métier. Poste basé à Agadir.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 5,
+    "required_skills": [
+      "FastAPI",
+      "PostgreSQL",
+      "Python",
+      "REST API"
+    ],
+    "desired_skills": [
+      "Redis",
+      "Docker",
+      "Git"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Agadir"
+  },
+  {
+    "title": "Développeur Back-End Python Junior",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de développer des API robustes et maintenables et optimiser les performances des services existants. Vous travaillerez avec FastAPI, Python, PostgreSQL et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "FastAPI",
+      "Python",
+      "PostgreSQL",
+      "REST API"
+    ],
+    "desired_skills": [
+      "Redis",
+      "Django"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Curiosité technique et goût pour la veille technologique.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Développeur Node.js Junior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de développer des services Node.js temps réel et des API consommées par les applications web et mobiles. Vous travaillerez avec REST API, Node.js, JavaScript et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "REST API",
+      "Node.js",
+      "JavaScript"
+    ],
+    "desired_skills": [
+      "Redis",
+      "Git",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Ingénieur DevOps Senior",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de automatiser le déploiement, superviser les environnements et fiabiliser la chaîne CI/CD des équipes de développement. Vous travaillerez avec Git, Linux, CI/CD et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 6,
+    "required_skills": [
+      "Git",
+      "Linux",
+      "CI/CD",
+      "Kubernetes"
+    ],
+    "desired_skills": [
+      "Azure",
+      "Python"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": null,
+    "location": "Casablanca"
+  },
+  {
+    "title": "Développeur Java / Spring Boot",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de concevoir des micro-services Java et participer à l'architecture des solutions de la plateforme. Vous travaillerez avec SQL, Java, REST API et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 2,
+    "required_skills": [
+      "SQL",
+      "Java",
+      "REST API"
+    ],
+    "desired_skills": [
+      "MySQL",
+      "Kubernetes",
+      "Git"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Développeur PHP Junior",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de maintenir et faire évoluer des applications web PHP et migrer progressivement les modules historiques. Vous travaillerez avec CSS, PHP, MySQL et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "CSS",
+      "PHP",
+      "MySQL"
+    ],
+    "desired_skills": [
+      "Git",
+      "REST API"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Tanger"
+  },
+  {
+    "title": "Développeur Back-End Python Senior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de développer des API robustes et maintenables et optimiser les performances des services existants. Vous travaillerez avec REST API, FastAPI, Python et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 6,
+    "required_skills": [
+      "REST API",
+      "FastAPI",
+      "Python"
+    ],
+    "desired_skills": [
+      "Django",
+      "Redis"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Marrakech"
+  },
+  {
+    "title": "Ingénieur IA Générative Junior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de développer des applications basées sur des LLM (assistants, agents, recherche documentaire) avec une approche orientée produit. Vous travaillerez avec LangChain, REST API, FastAPI et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "LangChain",
+      "REST API",
+      "FastAPI",
+      "Python"
+    ],
+    "desired_skills": [
+      "PostgreSQL",
+      "Redis"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Casablanca"
+  },
+  {
+    "title": "Ingénieur Cloud",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de concevoir et exploiter des architectures cloud sécurisées, scalables et maîtrisées en coût. Vous travaillerez avec AWS, Docker, Linux et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 3,
+    "required_skills": [
+      "AWS",
+      "Docker",
+      "Linux",
+      "CI/CD"
+    ],
+    "desired_skills": [
+      "Kubernetes",
+      "Azure",
+      "Git"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Développeur Back-End Django Junior",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de développer et maintenir une plateforme web Django et ses intégrations avec les systèmes partenaires. Vous travaillerez avec Django, PostgreSQL, REST API et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 1,
+    "required_skills": [
+      "Django",
+      "PostgreSQL",
+      "REST API",
+      "Python"
+    ],
+    "desired_skills": [
+      "Redis",
+      "Celery"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Développeur Full Stack Senior",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de concevoir et développer des applications web (API et interfaces) au sein d'une équipe agile, de la conception au déploiement. Vous travaillerez avec REST API, SQL, Node.js et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 7,
+    "required_skills": [
+      "REST API",
+      "SQL",
+      "Node.js",
+      "React"
+    ],
+    "desired_skills": [
+      "TypeScript",
+      "Docker",
+      "CI/CD"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Développeur Java / Spring Boot",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de concevoir des micro-services Java et participer à l'architecture des solutions de la plateforme. Vous travaillerez avec REST API, Spring Boot, Java et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 4,
+    "required_skills": [
+      "REST API",
+      "Spring Boot",
+      "Java",
+      "SQL"
+    ],
+    "desired_skills": [
+      "CI/CD",
+      "Git",
+      "Docker"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Curiosité technique et goût pour la veille technologique.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Analyste Business Intelligence",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de modéliser les données, concevoir des rapports décisionnels et accompagner les métiers dans leur utilisation. Vous travaillerez avec Excel, ETL, Power BI et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 2,
+    "required_skills": [
+      "Excel",
+      "ETL",
+      "Power BI"
+    ],
+    "desired_skills": [
+      "Statistiques",
+      "Azure",
+      "Python"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Data Engineer Junior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de construire et maintenir les pipelines de données (collecte, transformation, stockage) fiables et industrialisés. Vous travaillerez avec Airflow, Python, ETL et collaborerez avec les équipes produit et métier. Poste basé à Agadir.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "Airflow",
+      "Python",
+      "ETL",
+      "PostgreSQL"
+    ],
+    "desired_skills": [
+      "AWS",
+      "Git",
+      "Docker"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Agadir"
+  },
+  {
+    "title": "Développeur Back-End Python",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de développer des API robustes et maintenables et optimiser les performances des services existants. Vous travaillerez avec Python, REST API, PostgreSQL et collaborerez avec les équipes produit et métier. Poste basé à El Jadida.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 4,
+    "required_skills": [
+      "Python",
+      "REST API",
+      "PostgreSQL"
+    ],
+    "desired_skills": [
+      "Docker",
+      "Celery",
+      "Django"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Curiosité technique et goût pour la veille technologique.",
+    "location": "El Jadida"
+  },
+  {
+    "title": "Ingénieur Big Data",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de traiter de gros volumes de données et optimiser les traitements distribués de la plateforme data. Vous travaillerez avec Spark, Linux, Python et collaborerez avec les équipes produit et métier. Poste basé à Meknès.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 3,
+    "required_skills": [
+      "Spark",
+      "Linux",
+      "Python"
+    ],
+    "desired_skills": [
+      "ETL",
+      "AWS",
+      "Kubernetes"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Meknès"
+  },
+  {
+    "title": "Développeur Front-End",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de développer des interfaces web performantes, accessibles et responsives en lien étroit avec l'équipe design. Vous travaillerez avec JavaScript, React, CSS et collaborerez avec les équipes produit et métier. Poste basé à Salé.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 4,
+    "required_skills": [
+      "JavaScript",
+      "React",
+      "CSS",
+      "HTML"
+    ],
+    "desired_skills": [
+      "Vue.js",
+      "Agile"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Curiosité technique et goût pour la veille technologique.",
+    "location": "Salé"
+  },
+  {
+    "title": "Ingénieur IA Générative Junior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de développer des applications basées sur des LLM (assistants, agents, recherche documentaire) avec une approche orientée produit. Vous travaillerez avec Python, FastAPI, REST API et collaborerez avec les équipes produit et métier. Poste basé à Agadir.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "REST API",
+      "LangChain"
+    ],
+    "desired_skills": [
+      "Docker",
+      "Git",
+      "Redis"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Agadir"
+  },
+  {
+    "title": "Ingénieur QA Automatisation Junior",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de définir la stratégie de tests, automatiser les scénarios et intégrer la qualité dans la chaîne CI/CD. Vous travaillerez avec Git, REST API, Python et collaborerez avec les équipes produit et métier. Poste basé à Kénitra.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 1,
+    "required_skills": [
+      "Git",
+      "REST API",
+      "Python",
+      "CI/CD"
+    ],
+    "desired_skills": [
+      "Agile",
+      "Docker"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Kénitra"
+  },
+  {
+    "title": "Ingénieur IA Générative Junior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de développer des applications basées sur des LLM (assistants, agents, recherche documentaire) avec une approche orientée produit. Vous travaillerez avec FastAPI, Python, REST API et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 1,
+    "required_skills": [
+      "FastAPI",
+      "Python",
+      "REST API",
+      "LangChain"
+    ],
+    "desired_skills": [
+      "Docker",
+      "PostgreSQL",
+      "Git"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Data Engineer Senior",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de construire et maintenir les pipelines de données (collecte, transformation, stockage) fiables et industrialisés. Vous travaillerez avec SQL, ETL, Python et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 8,
+    "required_skills": [
+      "SQL",
+      "ETL",
+      "Python"
+    ],
+    "desired_skills": [
+      "AWS",
+      "Kubernetes"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Tanger"
+  },
+  {
+    "title": "Ingénieur IA Générative Senior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de développer des applications basées sur des LLM (assistants, agents, recherche documentaire) avec une approche orientée produit. Vous travaillerez avec REST API, Python, LangChain et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 5,
+    "required_skills": [
+      "REST API",
+      "Python",
+      "LangChain",
+      "FastAPI"
+    ],
+    "desired_skills": [
+      "Redis",
+      "PostgreSQL"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Fès"
+  },
+  {
+    "title": "Ingénieur QA Automatisation",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de définir la stratégie de tests, automatiser les scénarios et intégrer la qualité dans la chaîne CI/CD. Vous travaillerez avec CI/CD, REST API, Git et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 4,
+    "required_skills": [
+      "CI/CD",
+      "REST API",
+      "Git"
+    ],
+    "desired_skills": [
+      "JavaScript",
+      "Docker",
+      "SQL"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Casablanca"
+  },
+  {
+    "title": "Développeur Back-End Django Senior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de développer et maintenir une plateforme web Django et ses intégrations avec les systèmes partenaires. Vous travaillerez avec Django, REST API, PostgreSQL et collaborerez avec les équipes produit et métier. Poste basé à Tanger.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 7,
+    "required_skills": [
+      "Django",
+      "REST API",
+      "PostgreSQL"
+    ],
+    "desired_skills": [
+      "Git",
+      "Docker"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Tanger"
+  },
+  {
+    "title": "Ingénieur Cloud",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de concevoir et exploiter des architectures cloud sécurisées, scalables et maîtrisées en coût. Vous travaillerez avec CI/CD, AWS, Linux et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 3,
+    "required_skills": [
+      "CI/CD",
+      "AWS",
+      "Linux",
+      "Docker"
+    ],
+    "desired_skills": [
+      "Git",
+      "Python"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à travailler en mode projet avec des échéances serrées.",
+    "location": "Fès"
+  },
+  {
+    "title": "Ingénieur Big Data",
+    "description": "Rejoignez une équipe en croissance, vous aurez pour mission de traiter de gros volumes de données et optimiser les traitements distribués de la plateforme data. Vous travaillerez avec Python, SQL, Linux et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 4,
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Linux",
+      "Spark"
+    ],
+    "desired_skills": [
+      "Airflow",
+      "AWS"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Fès"
+  },
+  {
+    "title": "Développeur Back-End Django",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de développer et maintenir une plateforme web Django et ses intégrations avec les systèmes partenaires. Vous travaillerez avec REST API, PostgreSQL, Django et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 2,
+    "required_skills": [
+      "REST API",
+      "PostgreSQL",
+      "Django"
+    ],
+    "desired_skills": [
+      "Redis",
+      "Docker"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Curiosité technique et goût pour la veille technologique.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Développeur Node.js",
+    "description": "Dans le cadre du développement de nos activités, vous aurez pour mission de développer des services Node.js temps réel et des API consommées par les applications web et mobiles. Vous travaillerez avec MongoDB, REST API, JavaScript et collaborerez avec les équipes produit et métier. Poste basé à Casablanca.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 4,
+    "required_skills": [
+      "MongoDB",
+      "REST API",
+      "JavaScript",
+      "Node.js"
+    ],
+    "desired_skills": [
+      "Redis",
+      "Git"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": null,
+    "location": "Casablanca"
+  },
+  {
+    "title": "Développeur Back-End Python",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de développer des API robustes et maintenables et optimiser les performances des services existants. Vous travaillerez avec PostgreSQL, FastAPI, REST API et collaborerez avec les équipes produit et métier. Poste basé à Agadir.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 3,
+    "required_skills": [
+      "PostgreSQL",
+      "FastAPI",
+      "REST API",
+      "Python"
+    ],
+    "desired_skills": [
+      "Django",
+      "Celery",
+      "Docker"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Agadir"
+  },
+  {
+    "title": "Data Engineer",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de construire et maintenir les pipelines de données (collecte, transformation, stockage) fiables et industrialisés. Vous travaillerez avec Airflow, SQL, Python et collaborerez avec les équipes produit et métier. Poste basé à Marrakech.",
+    "degree_required": "Master en informatique ou diplôme d'ingénieur",
+    "experience_years": 4,
+    "required_skills": [
+      "Airflow",
+      "SQL",
+      "Python",
+      "PostgreSQL"
+    ],
+    "desired_skills": [
+      "Docker",
+      "Spark",
+      "AWS"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Esprit d'équipe et bonne communication écrite et orale.",
+    "location": "Marrakech"
+  },
+  {
+    "title": "Ingénieur Cloud Junior",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de concevoir et exploiter des architectures cloud sécurisées, scalables et maîtrisées en coût. Vous travaillerez avec CI/CD, Linux, Docker et collaborerez avec les équipes produit et métier. Poste basé à Rabat.",
+    "degree_required": "Diplôme d'ingénieur en informatique",
+    "experience_years": 0,
+    "required_skills": [
+      "CI/CD",
+      "Linux",
+      "Docker"
+    ],
+    "desired_skills": [
+      "Azure",
+      "Kubernetes"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": "Bonnes pratiques de test et de revue de code.",
+    "location": "Rabat"
+  },
+  {
+    "title": "Product Owner Data Junior",
+    "description": "Au sein d'une équipe technique dynamique, vous aurez pour mission de recueillir les besoins métier, prioriser le backlog et piloter la livraison de produits data avec les équipes techniques. Vous travaillerez avec SQL, Agile, Excel et collaborerez avec les équipes produit et métier. Poste basé à El Jadida.",
+    "degree_required": "Licence en informatique",
+    "experience_years": 1,
+    "required_skills": [
+      "SQL",
+      "Agile",
+      "Excel"
+    ],
+    "desired_skills": [
+      "Power BI",
+      "Tableau"
+    ],
+    "languages": [
+      "Français"
+    ],
+    "other_requirements": null,
+    "location": "El Jadida"
+  },
+  {
+    "title": "Ingénieur DevOps Junior",
+    "description": "Au cœur d'un projet stratégique, vous aurez pour mission de automatiser le déploiement, superviser les environnements et fiabiliser la chaîne CI/CD des équipes de développement. Vous travaillerez avec Docker, Kubernetes, CI/CD et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Master en informatique ou statistiques",
+    "experience_years": 0,
+    "required_skills": [
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Git"
+    ],
+    "desired_skills": [
+      "Python",
+      "Azure",
+      "Airflow"
+    ],
+    "languages": [
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Autonomie, rigueur et sens de l'organisation.",
+    "location": "Fès"
+  },
+  {
+    "title": "Ingénieur Machine Learning",
+    "description": "Pour accompagner la transformation digitale de nos clients, vous aurez pour mission de industrialiser des modèles de machine learning et assurer leur déploiement et leur suivi en production. Vous travaillerez avec Machine Learning, Python, Docker et collaborerez avec les équipes produit et métier. Poste basé à Fès.",
+    "degree_required": "Licence ou Master en informatique ou statistiques",
+    "experience_years": 4,
+    "required_skills": [
+      "Machine Learning",
+      "Python",
+      "Docker",
+      "Git"
+    ],
+    "desired_skills": [
+      "AWS",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "other_requirements": "Capacité à communiquer des résultats à des non-spécialistes.",
+    "location": "Fès"
+  }
+]
